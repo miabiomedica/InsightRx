@@ -1,0 +1,13 @@
+id_conteudo,titulo,tema_cientifico,produto,linha_terapeutica,formato,duracao_min,nivel,competencia
+CONT-01,Diagnostico diferencial entre esquizofrenia e transtorno esquizoafetivo,Diagnostico diferencial,Produto A,Psiquiatria,Caso clinico,18,Avancado,Raciocinio clinico
+CONT-02,Sinais precoces de primeiro episodio psicotico,Diagnostico diferencial,Produto A,Psiquiatria,Video,9,Intermediario,Raciocinio clinico
+CONT-03,Erros comuns na diferenciacao entre mania e psicose,Diagnostico diferencial,Produto A,Psiquiatria,Microlearning,6,Intermediario,Raciocinio clinico
+CONT-04,Quiz de diagnostico diferencial em psicose,Diagnostico diferencial,Produto A,Psiquiatria,Quiz,12,Avancado,Avaliacao
+CONT-05,Manejo de ganho de peso associado a antipsicoticos,Efeitos adversos metabolicos,Produto A,Psiquiatria,Video,14,Intermediario,Manejo clinico
+CONT-06,Monitorizacao metabolica na pratica ambulatorial,Efeitos adversos metabolicos,Produto B,Psiquiatria,Caso clinico,20,Avancado,Manejo clinico
+CONT-07,Perfil metabolico comparado entre atipicos,Efeitos adversos metabolicos,Produto A,Psiquiatria,Infografico,5,Basico,Conhecimento tecnico
+CONT-08,Interacoes medicamentosas relevantes em psiquiatria,Farmacocinetica e interacoes,Produto A,Psiquiatria,Caso clinico,22,Avancado,Conhecimento tecnico
+CONT-09,Metabolismo hepatico e ajuste de dose,Farmacocinetica e interacoes,Produto B,Psiquiatria,Video,16,Intermediario,Conhecimento tecnico
+CONT-10,Flashcards de farmacocinetica aplicada,Farmacocinetica e interacoes,Produto A,Psiquiatria,Flashcards,7,Basico,Retencao
+CONT-11,Estrategias de switch entre antipsicoticos,Adesao e switch terapeutico,Produto A,Psiquiatria,Caso clinico,19,Avancado,Manejo clinico
+CONT-12,Conversa sobre adesao com o paciente e a familia,Adesao e switch terapeutico,Produto B,Psiquiatria,Podcast,24,Intermediario,Comunicacao

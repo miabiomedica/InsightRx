@@ -1,0 +1,97 @@
+regiao,periodo,classe_terapeutica,volume_demanda,variacao_periodo
+SP-Interior,2026-04,Antipsicoticos atipicos,41200,0.0
+SP-Interior,2026-05,Antipsicoticos atipicos,41983,1.9
+SP-Interior,2026-06,Antipsicoticos atipicos,41437,-1.3
+SP-Interior,2026-07,Antipsicoticos atipicos,33813,-18.4
+SP-Interior,2026-04,Antipsicoticos tipicos,14008,0.0
+SP-Interior,2026-05,Antipsicoticos tipicos,13560,-3.2
+SP-Interior,2026-06,Antipsicoticos tipicos,13912,2.6
+SP-Interior,2026-07,Antipsicoticos tipicos,13954,0.3
+SP-Interior,2026-04,Estabilizadores de humor,21424,0.0
+SP-Interior,2026-05,Estabilizadores de humor,21788,1.7
+SP-Interior,2026-06,Estabilizadores de humor,22616,3.8
+SP-Interior,2026-07,Estabilizadores de humor,22164,-2.0
+MG-Sul,2026-04,Antipsicoticos atipicos,28700,0.0
+MG-Sul,2026-05,Antipsicoticos atipicos,29044,1.2
+MG-Sul,2026-06,Antipsicoticos atipicos,29509,1.6
+MG-Sul,2026-07,Antipsicoticos atipicos,22988,-22.1
+MG-Sul,2026-04,Antipsicoticos tipicos,9758,0.0
+MG-Sul,2026-05,Antipsicoticos tipicos,9797,0.4
+MG-Sul,2026-06,Antipsicoticos tipicos,9523,-2.8
+MG-Sul,2026-07,Antipsicoticos tipicos,9456,-0.7
+MG-Sul,2026-04,Estabilizadores de humor,14924,0.0
+MG-Sul,2026-05,Estabilizadores de humor,14805,-0.8
+MG-Sul,2026-06,Estabilizadores de humor,15086,1.9
+MG-Sul,2026-07,Estabilizadores de humor,15599,3.4
+PR-Oeste,2026-04,Antipsicoticos atipicos,19400,0.0
+PR-Oeste,2026-05,Antipsicoticos atipicos,19225,-0.9
+PR-Oeste,2026-06,Antipsicoticos atipicos,19610,2.0
+PR-Oeste,2026-07,Antipsicoticos atipicos,19845,1.2
+PR-Oeste,2026-04,Antipsicoticos tipicos,6596,0.0
+PR-Oeste,2026-05,Antipsicoticos tipicos,6517,-1.2
+PR-Oeste,2026-06,Antipsicoticos tipicos,6784,4.1
+PR-Oeste,2026-07,Antipsicoticos tipicos,6988,3.0
+PR-Oeste,2026-04,Estabilizadores de humor,10088,0.0
+PR-Oeste,2026-05,Estabilizadores de humor,10179,0.9
+PR-Oeste,2026-06,Estabilizadores de humor,10189,0.1
+PR-Oeste,2026-07,Estabilizadores de humor,10087,-1.0
+RJ-Capital,2026-04,Antipsicoticos atipicos,36800,0.0
+RJ-Capital,2026-05,Antipsicoticos atipicos,36469,-0.9
+RJ-Capital,2026-06,Antipsicoticos atipicos,38037,4.3
+RJ-Capital,2026-07,Antipsicoticos atipicos,36249,-4.7
+RJ-Capital,2026-04,Antipsicoticos tipicos,12512,0.0
+RJ-Capital,2026-05,Antipsicoticos tipicos,12474,-0.3
+RJ-Capital,2026-06,Antipsicoticos tipicos,12549,0.6
+RJ-Capital,2026-07,Antipsicoticos tipicos,13101,4.4
+RJ-Capital,2026-04,Estabilizadores de humor,19136,0.0
+RJ-Capital,2026-05,Estabilizadores de humor,19480,1.8
+RJ-Capital,2026-06,Estabilizadores de humor,19636,0.8
+RJ-Capital,2026-07,Estabilizadores de humor,19597,-0.2
+BA-Litoral,2026-04,Antipsicoticos atipicos,22100,0.0
+BA-Litoral,2026-05,Antipsicoticos atipicos,21658,-2.0
+BA-Litoral,2026-06,Antipsicoticos atipicos,21528,-0.6
+BA-Litoral,2026-07,Antipsicoticos atipicos,22884,6.3
+BA-Litoral,2026-04,Antipsicoticos tipicos,7514,0.0
+BA-Litoral,2026-05,Antipsicoticos tipicos,7709,2.6
+BA-Litoral,2026-06,Antipsicoticos tipicos,7825,1.5
+BA-Litoral,2026-07,Antipsicoticos tipicos,8028,2.6
+BA-Litoral,2026-04,Estabilizadores de humor,11492,0.0
+BA-Litoral,2026-05,Estabilizadores de humor,11274,-1.9
+BA-Litoral,2026-06,Estabilizadores de humor,11375,0.9
+BA-Litoral,2026-07,Estabilizadores de humor,11819,3.9
+RS-Serra,2026-04,Antipsicoticos atipicos,17600,0.0
+RS-Serra,2026-05,Antipsicoticos atipicos,17600,0.0
+RS-Serra,2026-06,Antipsicoticos atipicos,17970,2.1
+RS-Serra,2026-07,Antipsicoticos atipicos,17448,-2.9
+RS-Serra,2026-04,Antipsicoticos tipicos,5984,0.0
+RS-Serra,2026-05,Antipsicoticos tipicos,5834,-2.5
+RS-Serra,2026-06,Antipsicoticos tipicos,6085,4.3
+RS-Serra,2026-07,Antipsicoticos tipicos,6170,1.4
+RS-Serra,2026-04,Estabilizadores de humor,9152,0.0
+RS-Serra,2026-05,Estabilizadores de humor,9006,-1.6
+RS-Serra,2026-06,Estabilizadores de humor,8807,-2.2
+RS-Serra,2026-07,Estabilizadores de humor,8887,0.9
+SC-Vale,2026-04,Antipsicoticos atipicos,15300,0.0
+SC-Vale,2026-05,Antipsicoticos atipicos,15438,0.9
+SC-Vale,2026-06,Antipsicoticos atipicos,15005,-2.8
+SC-Vale,2026-07,Antipsicoticos atipicos,15576,3.8
+SC-Vale,2026-04,Antipsicoticos tipicos,5202,0.0
+SC-Vale,2026-05,Antipsicoticos tipicos,5431,4.4
+SC-Vale,2026-06,Antipsicoticos tipicos,5637,3.8
+SC-Vale,2026-07,Antipsicoticos tipicos,5649,0.2
+SC-Vale,2026-04,Estabilizadores de humor,7956,0.0
+SC-Vale,2026-05,Estabilizadores de humor,7749,-2.6
+SC-Vale,2026-06,Estabilizadores de humor,7997,3.2
+SC-Vale,2026-07,Estabilizadores de humor,8037,0.5
+GO-Centro,2026-04,Antipsicoticos atipicos,13900,0.0
+GO-Centro,2026-05,Antipsicoticos atipicos,14206,2.2
+GO-Centro,2026-06,Antipsicoticos atipicos,14291,0.6
+GO-Centro,2026-07,Antipsicoticos atipicos,12919,-9.6
+GO-Centro,2026-04,Antipsicoticos tipicos,4726,0.0
+GO-Centro,2026-05,Antipsicoticos tipicos,4665,-1.3
+GO-Centro,2026-06,Antipsicoticos tipicos,4814,3.2
+GO-Centro,2026-07,Antipsicoticos tipicos,5021,4.3
+GO-Centro,2026-04,Estabilizadores de humor,7228,0.0
+GO-Centro,2026-05,Estabilizadores de humor,7112,-1.6
+GO-Centro,2026-06,Estabilizadores de humor,7176,0.9
+GO-Centro,2026-07,Estabilizadores de humor,7148,-0.4
